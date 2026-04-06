@@ -4,5 +4,5 @@ A React + Vite dashboard for tracking job applications, analytics, and hiring pi
 
 ## Development
 
-1. Install dependencies: `npm install`
-2. Start development server: `npm run dev`
+1. Install dependencies: npm install  
+2. Start development server: npm run dev
